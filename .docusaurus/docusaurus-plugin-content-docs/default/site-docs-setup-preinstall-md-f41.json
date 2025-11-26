@@ -1,0 +1,24 @@
+{
+  "id": "setup/preinstall",
+  "title": "preinstall",
+  "description": "",
+  "source": "@site/docs/setup/preinstall.md",
+  "sourceDirName": "setup",
+  "slug": "/setup/preinstall",
+  "permalink": "/setup/preinstall",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/stratosphere-ve/stratosphere-docs/edit/main/docs/setup/preinstall.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Hardware",
+    "permalink": "/setup/hardware"
+  },
+  "next": {
+    "title": "Installation",
+    "permalink": "/setup/install"
+  }
+}

@@ -1,0 +1,16 @@
+export default {
+  "0394bdba": [() => import(/* webpackChunkName: "0394bdba" */ "@site/docs/setup/install.md"), "@site/docs/setup/install.md", require.resolveWeak("@site/docs/setup/install.md")],
+  "0f9d47ad": [() => import(/* webpackChunkName: "0f9d47ad" */ "@site/docs/setup/hardware.md"), "@site/docs/setup/hardware.md", require.resolveWeak("@site/docs/setup/hardware.md")],
+  "17896441": [() => import(/* webpackChunkName: "17896441" */ "@theme/DocItem"), "@theme/DocItem", require.resolveWeak("@theme/DocItem")],
+  "1f391b9e": [() => import(/* webpackChunkName: "1f391b9e" */ "@theme/MDXPage"), "@theme/MDXPage", require.resolveWeak("@theme/MDXPage")],
+  "22dd74f7": [() => import(/* webpackChunkName: "22dd74f7" */ "@generated/docusaurus-plugin-content-docs/default/p/index-466.json"), "@generated/docusaurus-plugin-content-docs/default/p/index-466.json", require.resolveWeak("@generated/docusaurus-plugin-content-docs/default/p/index-466.json")],
+  "23374ca6": [() => import(/* webpackChunkName: "23374ca6" */ "@site/docs/README.md"), "@site/docs/README.md", require.resolveWeak("@site/docs/README.md")],
+  "3226ceef": [() => import(/* webpackChunkName: "3226ceef" */ "@site/docs/introduction/philosophy.md"), "@site/docs/introduction/philosophy.md", require.resolveWeak("@site/docs/introduction/philosophy.md")],
+  "393be207": [() => import(/* webpackChunkName: "393be207" */ "@site/src/pages/markdown-page.md"), "@site/src/pages/markdown-page.md", require.resolveWeak("@site/src/pages/markdown-page.md")],
+  "5e95c892": [() => import(/* webpackChunkName: "5e95c892" */ "@theme/DocsRoot"), "@theme/DocsRoot", require.resolveWeak("@theme/DocsRoot")],
+  "a7456010": [() => import(/* webpackChunkName: "a7456010" */ "@generated/docusaurus-plugin-content-pages/default/__plugin.json"), "@generated/docusaurus-plugin-content-pages/default/__plugin.json", require.resolveWeak("@generated/docusaurus-plugin-content-pages/default/__plugin.json")],
+  "a7bd4aaa": [() => import(/* webpackChunkName: "a7bd4aaa" */ "@theme/DocVersionRoot"), "@theme/DocVersionRoot", require.resolveWeak("@theme/DocVersionRoot")],
+  "a94703ab": [() => import(/* webpackChunkName: "a94703ab" */ "@theme/DocRoot"), "@theme/DocRoot", require.resolveWeak("@theme/DocRoot")],
+  "aba21aa0": [() => import(/* webpackChunkName: "aba21aa0" */ "@generated/docusaurus-plugin-content-docs/default/__plugin.json"), "@generated/docusaurus-plugin-content-docs/default/__plugin.json", require.resolveWeak("@generated/docusaurus-plugin-content-docs/default/__plugin.json")],
+  "c87665c5": [() => import(/* webpackChunkName: "c87665c5" */ "@site/docs/introduction/welcome.md"), "@site/docs/introduction/welcome.md", require.resolveWeak("@site/docs/introduction/welcome.md")],
+  "f417c3e4": [() => import(/* webpackChunkName: "f417c3e4" */ "@site/docs/setup/preinstall.md"), "@site/docs/setup/preinstall.md", require.resolveWeak("@site/docs/setup/preinstall.md")],};

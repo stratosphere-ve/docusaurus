@@ -1,0 +1,24 @@
+{
+  "id": "setup/hardware",
+  "title": "Hardware",
+  "description": "Minimum Requirements",
+  "source": "@site/docs/setup/hardware.md",
+  "sourceDirName": "setup",
+  "slug": "/setup/hardware",
+  "permalink": "/setup/hardware",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/stratosphere-ve/stratosphere-docs/edit/main/docs/setup/hardware.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "philosophy",
+    "permalink": "/introduction/philosophy"
+  },
+  "next": {
+    "title": "preinstall",
+    "permalink": "/setup/preinstall"
+  }
+}

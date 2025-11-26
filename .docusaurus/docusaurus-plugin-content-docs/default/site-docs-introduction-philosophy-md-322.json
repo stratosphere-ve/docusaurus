@@ -1,0 +1,24 @@
+{
+  "id": "introduction/philosophy",
+  "title": "philosophy",
+  "description": "",
+  "source": "@site/docs/introduction/philosophy.md",
+  "sourceDirName": "introduction",
+  "slug": "/introduction/philosophy",
+  "permalink": "/introduction/philosophy",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/stratosphere-ve/stratosphere-docs/edit/main/docs/introduction/philosophy.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Welcome",
+    "permalink": "/introduction/welcome"
+  },
+  "next": {
+    "title": "Hardware",
+    "permalink": "/setup/hardware"
+  }
+}

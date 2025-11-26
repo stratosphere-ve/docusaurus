@@ -1,0 +1,24 @@
+{
+  "id": "introduction/welcome",
+  "title": "Welcome",
+  "description": "So you decided to install my Very not even close to being done, unpolished, pre-alpha Hyper-Visor. Well heres what you can expect to get from it:",
+  "source": "@site/docs/introduction/welcome.md",
+  "sourceDirName": "introduction",
+  "slug": "/introduction/welcome",
+  "permalink": "/introduction/welcome",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/stratosphere-ve/stratosphere-docs/edit/main/docs/introduction/welcome.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "previous": {
+    "title": "Welcome to Stratosphere",
+    "permalink": "/"
+  },
+  "next": {
+    "title": "philosophy",
+    "permalink": "/introduction/philosophy"
+  }
+}

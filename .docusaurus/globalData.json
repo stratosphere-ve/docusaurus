@@ -1,0 +1,58 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/",
+          "mainDocId": "README",
+          "docs": [
+            {
+              "id": "introduction/philosophy",
+              "path": "/introduction/philosophy",
+              "sidebar": "docs"
+            },
+            {
+              "id": "introduction/welcome",
+              "path": "/introduction/welcome",
+              "sidebar": "docs"
+            },
+            {
+              "id": "README",
+              "path": "/",
+              "sidebar": "docs"
+            },
+            {
+              "id": "setup/hardware",
+              "path": "/setup/hardware",
+              "sidebar": "docs"
+            },
+            {
+              "id": "setup/install",
+              "path": "/setup/install",
+              "sidebar": "docs"
+            },
+            {
+              "id": "setup/preinstall",
+              "path": "/setup/preinstall",
+              "sidebar": "docs"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "docs": {
+              "link": {
+                "path": "/",
+                "label": "README"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

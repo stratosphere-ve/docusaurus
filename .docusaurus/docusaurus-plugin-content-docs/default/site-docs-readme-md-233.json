@@ -1,0 +1,20 @@
+{
+  "id": "README",
+  "title": "Welcome to Stratosphere",
+  "description": "Updated 2025-11-25",
+  "source": "@site/docs/README.md",
+  "sourceDirName": ".",
+  "slug": "/",
+  "permalink": "/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/stratosphere-ve/stratosphere-docs/edit/main/docs/README.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docs",
+  "next": {
+    "title": "Welcome",
+    "permalink": "/introduction/welcome"
+  }
+}
